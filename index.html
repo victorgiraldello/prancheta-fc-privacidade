@@ -26,7 +26,7 @@
 <body>
 <main>
 <h1>Política de Privacidade do Prancheta FC</h1>
-<p class="data">Última atualização: 18 de dezembro de 2026</p>
+<p class="data">Última atualização: 27 de dezembro de 2026</p>
 
 <p>Esta política explica como o jogo <strong>Prancheta FC</strong> (pacote <code>com.vsoft.pranchetafc</code>),
 desenvolvido pela Vsoft, trata os dados de quem joga. Ela vale para o app no Android distribuído pelo Google Play.</p>
@@ -37,6 +37,8 @@ desenvolvido pela Vsoft, trata os dados de quem joga. Ela vale para o app no And
   <li>Não pedimos cadastro: a conta com Google é opcional.</li>
   <li>Relatório de falhas, contagem de retorno e anúncios personalizados só ligam se você permitir, na primeira vez
     que abre o jogo ou depois em <em>Configurações &gt; Privacidade</em>. O jogo funciona igual com qualquer escolha.</li>
+  <li>O amistoso online é opcional. Quem joga recebe um apelido escolhido por você e o nome do seu clube; o seu
+    e-mail nunca aparece para outros jogadores.</li>
   <li>Não vendemos dados de ninguém.</li>
 </ul>
 
@@ -80,11 +82,37 @@ guardados no armazenamento do app, no seu celular. Desinstalar o app ou limpar o
       <td>Google (Firebase Authentication)</td>
       <td>Só se você escolher entrar com Google</td>
     </tr>
+    <tr>
+      <td>Identificador da conta, o apelido que você escolher e o time do amistoso (nome, sigla, cores e escudo do clube;
+        nome de camisa, posição e atributos de até 18 jogadores, a formação e a tática)</td>
+      <td>Criar e aceitar desafios, jogar a partida no servidor e mostrar o resultado e o seu retrospecto contra cada
+        adversário</td>
+      <td>Servidor do amistoso do Prancheta FC, no Google Cloud (Cloud Run e Firestore, em São Paulo). O adversário vê o
+        seu apelido, o seu clube e o resultado</td>
+      <td>Só quando você usa o Amistoso online</td>
+    </tr>
+    <tr>
+      <td>Atestado de integridade do app (Firebase App Check com Play Integrity)</td>
+      <td>Confirmar que o pedido ao servidor do amistoso vem do app instalado pelo Google Play</td>
+      <td>Google (Firebase App Check)</td>
+      <td>Só quando você usa o Amistoso online</td>
+    </tr>
   </tbody>
 </table>
 <p>Os dados enviados trafegam criptografados. Cada serviço do Google trata esses dados de acordo com a
 <a href="https://policies.google.com/privacy?hl=pt-BR">Política de Privacidade do Google</a>.
 Mais detalhes em <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR">como o Google usa dados de apps parceiros</a>.</p>
+
+<h2>Amistoso online</h2>
+<p>O amistoso online é opcional e só funciona com a conta com Google. A sua carreira não sai do celular: vai para o
+servidor só uma cópia do time que entra em campo. O amistoso não muda nada no seu jogo salvo.</p>
+<ul>
+  <li><strong>Desafios e resultados</strong> (as duas cópias de time, o resultado e os dados para refazer a partida) ficam
+    guardados por até 60 dias depois do jogo ou do vencimento do convite, e depois são apagados.</li>
+  <li><strong>O retrospecto</strong> (vitórias, empates, derrotas e gols contra cada adversário) fica guardado enquanto a
+    sua conta existir.</li>
+  <li>Não há chat nem troca de mensagens entre jogadores.</li>
+</ul>
 
 <h2>Suas escolhas</h2>
 <ul>
@@ -97,8 +125,12 @@ Mais detalhes em <a href="https://policies.google.com/technologies/partner-sites
 <h2>Como apagar seus dados</h2>
 <ul>
   <li><strong>Jogos salvos:</strong> apague um save na tela de Início do jogo, ou desinstale o app.</li>
-  <li><strong>Conta com Google:</strong> em <em>Configurações</em>, use “Apagar a conta”. Isso remove a sua conta do jogo
-    (nome, e-mail e identificador).</li>
+  <li id="apagar-conta"><strong>Conta com Google:</strong> em <em>Configurações</em>, use “Apagar a conta”. Isso remove a sua
+    conta do jogo (nome, e-mail e identificador) e tudo o que o servidor do amistoso guarda dela: o apelido, os desafios
+    que ninguém jogou e o seu retrospecto. Nos amistosos já jogados, o seu apelido é trocado por “Conta apagada”, para o
+    histórico do adversário continuar sem identificar você.</li>
+  <li><strong>Sem o app:</strong> para pedir a exclusão da conta e dos dados do amistoso, escreva para o e-mail abaixo
+    com o assunto “Apagar conta do Prancheta FC”, a partir do e-mail da sua conta Google. Apagamos em até 15 dias.</li>
   <li><strong>Qualquer outro pedido</strong> de acesso, correção ou exclusão de dados: escreva para o e-mail abaixo.
     Respondemos em até 15 dias.</li>
 </ul>
